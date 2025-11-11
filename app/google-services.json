@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "861665157035",
+    "project_id": "app-egresados-a5f73",
+    "storage_bucket": "app-egresados-a5f73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861665157035:android:8b5484e36d71203ea17cee",
+        "android_client_info": {
+          "package_name": "com.example.app_egresados"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDc_mK9TmKA5Bs4JdhhjxHl4SJKg6HgfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
